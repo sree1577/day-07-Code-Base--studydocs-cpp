@@ -1,29 +1,20 @@
 🧩 C++ + Web Sorting Visualizer
-Codebase Study Project (P7 – 30 Days 30 Projects)
 
-A hybrid C++ + Web project that demonstrates how high-performance C++ logic can be integrated with a modern web interface for visualization.
+P7 – 30 Days 30 Projects | Codebase Study
+A hybrid C++ + Web project that demonstrates how core logic written in C++ can be integrated with a web interface for visualization using HTML, CSS, and JavaScript.
 This project focuses on codebase understanding, modular design, and real-world architecture.
 
 📌 Project Overview
-
-This project implements a sorting algorithm in C++ and visualizes the sorted output using HTML, CSS, and JavaScript.
-
-C++ → Handles core algorithm logic
-
-Web (HTML/CSS/JS) → Handles visualization
-
-File-based communication → Connects C++ with Web
+Sorting logic implemented in C++
+Visualization done using HTML, CSS, JavaScript
+Communication between C++ and Web via file-based I/O
+C++ → Core algorithm
+Web → UI & visualization
 
 🎯 Objectives
-
-Study a real-world hybrid codebase
-
-Understand separation of concerns
-
+Understand a real-world hybrid codebase
 Practice C++ modular programming
-
 Learn C++ ↔ Web integration
-
 Build documentation-ready projects
 
 🛠 Tech Stack
@@ -51,132 +42,78 @@ P7-Code-Base-Docs/
 │
 └── README.md
 
-🔁 Application Flow
-User Interaction (Browser)
+🔁 How It Works
+User clicks button in browser
         ↓
-JavaScript (Fetch Output)
+JavaScript fetches output file
         ↓
-C++ Algorithm Execution
+C++ runs sorting algorithm
         ↓
-File Output (result.txt)
+Sorted data written to file
         ↓
-Web Visualization
+Web displays visualization
 
-🧠 C++ Code Explanation
+🧠 C++ Code Summary
+
 main.cpp
-
-Entry point of the application
-
-Initializes input data
-
+Program entry point
 Calls sorting algorithm
-
-Writes sorted result to file
+Writes sorted output to file
 
 algorithms.h
-
-Declares sorting function
-
-Enables modular design
+Function declaration
 
 algorithms.cpp
+Bubble Sort implementation
 
-Implements Bubble Sort logic
+🌐 Web Code Summary
 
-🌐 Web Code Explanation
 index.html
-
-Defines UI layout
-
-Contains button and visualization container
+UI structure and controls
 
 style.css
-
-Handles layout and visual styling
-
-Implements bar-based visualization
+Page styling and bar visualization
 
 script.js
-
-Fetches sorted output from file
-
-Converts data to bars dynamically
-
+Fetches sorted data
+Converts values into bars
 Handles NaN-safe parsing
 
-▶️ How to Run the Project
+▶️ How to Run
 1️⃣ Compile & Run C++ Code
 cd cpp
 g++ main.cpp algorithms.cpp -o sort
 ./sort
-
-
-✔ This generates output/result.txt
-
+✔ Generates output/result.txt
 2️⃣ Run Web Interface (Important)
-
 ❌ Do NOT open index.html directly
 ✅ Use a local server
-
 Option 1: VS Code Live Server (Recommended)
-
-Right click index.html
-
-Open with Live Server
-
+Right-click index.html → Open with Live Server
 Option 2: Python Server
 cd web
 python -m http.server 5500
-
-
-Open in browser:
-
+Open:
 http://localhost:5500/index.html
 
 🧪 Sample Output
 result.txt
 10 20 30 40 50
 
-Web Visualization
 
-Bars displayed in sorted order
-
-Heights proportional to values
-
-No NaN issues
-
-⚠️ Common Issues & Fixes
-Issue	Cause	Fix
-No output in terminal	Output written to file	Check output/result.txt
-NaN in UI	Extra spaces / fetch issue	Safe parsing in JS
-File not found	Missing output folder	Create folder manually
-Fetch blocked	Opened via file://	Use local server
-🚀 Future Enhancements
-
+🚀 Future Improvements
 Step-by-step sorting animation
-
 Multiple sorting algorithms
-
 UI input → C++ processing
-
-WebAssembly (C++ → Browser)
-
-Backend-based integration
+WebAssembly integration
 
 🎓 Learning Outcomes
-
-Real-world hybrid architecture
-
-Clean C++ modular coding
-
-Web visualization techniques
-
+Hybrid system architecture
+Modular C++ coding
+C++ ↔ Web integration
 Debugging cross-layer issues
-
-Writing professional documentation
+Writing clean project documentation
 
 👩‍💻 Author
-
 Dhanyata Kothapalli
-B.Tech Student | Aspiring Software Engineer
-30 Days – 30 Projects Challenge
+B.Tech Student | 30 Days – 30 Projects Challenge
