@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #0f172a;
+    color: white;
+}
+
+#bars {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.bar {
+    width: 40px;
+    margin: 5px;
+    background: #38bdf8;
+    color: black;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    font-weight: bold;
+}
