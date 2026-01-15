@@ -1,119 +1,135 @@
 🧩 C++ + Web Sorting Visualizer
 
 P7 – 30 Days 30 Projects | Codebase Study
-A hybrid C++ + Web project that demonstrates how core logic written in C++ can be integrated with a web interface for visualization using HTML, CSS, and JavaScript.
-This project focuses on codebase understanding, modular design, and real-world architecture.
 
-📌 Project Overview
-Sorting logic implemented in C++
-Visualization done using HTML, CSS, JavaScript
-Communication between C++ and Web via file-based I/O
-C++ → Core algorithm
-Web → UI & visualization
+A high-level, interactive web-based sorting visualizer that demonstrates how classic sorting algorithms work internally through real-time animations and user-driven input.
 
-🎯 Objectives
-Understand a real-world hybrid codebase
-Practice C++ modular programming
-Learn C++ ↔ Web integration
-Build documentation-ready projects
+This project focuses on algorithm understanding, clean UI design, runtime visualization, and modular frontend architecture, making it suitable for learning, portfolios, and technical interviews.
 
-🛠 Tech Stack
-Layer	Technology
-Core Logic	C++
-Frontend	HTML
-Styling	CSS
-Interactivity	JavaScript
-Integration	File-based I/O
-📂 Project Structure
+### 📌 Project Overview
+
+- Sorting logic implemented using JavaScript
+- Visualization handled using HTML, CSS, and DOM manipulation
+- Runtime user input (manual & auto-generated)
+- Real-time step-by-step sorting animation
+- Focus on clarity, correctness, and user experience
+
+Algorithm → Logic  
+Web UI → Visualization & Interaction
+
+### 🎯 Objectives
+
+- Understand sorting algorithms visually
+- Practice clean, modular JavaScript logic
+- Build an interactive, user-friendly visualizer
+- Learn how UI state and animations are managed in real applications
+- Create documentation-ready, portfolio-quality projects
+
+### 🛠 Tech Stack
+
+Layer            Technology
+Core Logic       JavaScript
+Frontend         HTML5
+Styling          CSS3
+Interactivity    JavaScript (ES6)
+Visualization    DOM Manipulation
+
+### 📂 Project Structure
 P7-Code-Base-Docs/
-│
 ├── cpp/
 │   ├── main.cpp
 │   ├── algorithms.cpp
 │   └── algorithms.h
-│
 ├── web/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
-│
-├── output/
-│   └── result.txt
-│
 └── README.md
 
-🔁 How It Works
-User clicks button in browser
+### 🔁 How It Works
+
+User enters input / auto-generates data
         ↓
-JavaScript fetches output file
+JavaScript validates input
         ↓
-C++ runs sorting algorithm
+Bars are generated dynamically
         ↓
-Sorted data written to file
+Sorting algorithm runs step-by-step
         ↓
-Web displays visualization
+Bars animate in real time
 
-🧠 C++ Code Summary
+✔ No backend  
+✔ No file-based I/O  
+✔ No manual execution  
+✔ True runtime visualization 
 
-main.cpp
-Program entry point
-Calls sorting algorithm
-Writes sorted output to file
-
-algorithms.h
-Function declaration
-
-algorithms.cpp
-Bubble Sort implementation
-
-🌐 Web Code Summary
-
-index.html
-UI structure and controls
-
-style.css
-Page styling and bar visualization
+### 🌐 Web Code Summary
 
 script.js
-Fetches sorted data
-Converts values into bars
-Handles NaN-safe parsing
+- Implements Bubble Sort, Insertion Sort, and Selection Sort
+- Handles input validation
+- Controls animation speed
+- Manages UI state during sorting
+- Updates DOM in real time for visualization
 
-▶️ How to Run
-1️⃣ Compile & Run C++ Code
-cd cpp
-g++ main.cpp algorithms.cpp -o sort
-./sort
-✔ Generates output/result.txt
-2️⃣ Run Web Interface (Important)
-❌ Do NOT open index.html directly
-✅ Use a local server
-Option 1: VS Code Live Server (Recommended)
-Right-click index.html → Open with Live Server
-Option 2: Python Server
-cd web
-python -m http.server 5500
-Open:
-http://localhost:5500/index.html
+index.html
+- Defines UI structure
+- Input fields for numbers
+- Algorithm and speed selection
+- Control buttons (Visualize, Auto Generate, Reset)
 
-🧪 Sample Output
-result.txt
-10 20 30 40 50
+style.css
+- Modern, clean UI styling
+- Responsive layout
+- Color-coded bars for clarity
+- Visual emphasis on comparisons and swaps
 
+### ▶️ How to Run
 
-🚀 Future Improvements
-Step-by-step sorting animation
-Multiple sorting algorithms
-UI input → C++ processing
-WebAssembly integration
+Method 1: Using Live Server (Recommended)
 
-🎓 Learning Outcomes
-Hybrid system architecture
-Modular C++ coding
-C++ ↔ Web integration
-Debugging cross-layer issues
-Writing clean project documentation
+1. Open the project folder in Visual Studio Code
+2. Install the Live Server extension
+3. Right-click on index.html
+4. Select "Open with Live Server"
 
-👩‍💻 Author
-Dhanyata Kothapalli
-B.Tech Student | 30 Days – 30 Projects Challenge
+Method 2: Open Directly in Browser
+
+1. Navigate to the project folder
+2. Double-click index.html
+
+✔ No compilation required  
+✔ No server-side setup  
+✔ Works in any modern browser  
+
+### 🧪 Sample Usage
+
+Manual Input:
+45 12 78 34 23
+
+Auto Generate:
+- Click "Auto Generate"
+- Random numbers are generated automatically
+
+Controls:
+- Select sorting algorithm
+- Choose animation speed
+- Click "Visualize" to start sorting
+
+### 🚀 Future Improvements
+
+- Add Quick Sort and Merge Sort
+- Side-by-side algorithm comparison
+- Time and space complexity visualization
+- Dark / Light theme toggle
+- Mobile responsiveness
+- Deploy using GitHub Pages
+
+### 🎓 Learning Outcomes
+
+- Strong understanding of sorting algorithms
+- Real-time visualization of algorithm behavior
+- UI state management during async operations
+- Writing clean, modular, readable JavaScript
+- Translating abstract algorithm logic into visual learning tools
+- Creating high-quality technical documentation

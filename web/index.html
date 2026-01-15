@@ -2,16 +2,44 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>C++ Sorting Visualizer</title>
+    <title>Sorting Visualizer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Sorting Visualizer (C++ + Web)</h1>
+<div class="app">
+    <h1>Sorting Visualizer</h1>
+    <p class="tagline">Learn sorting algorithms visually</p>
 
-<button onclick="loadData()">Load Sorted Data</button>
+    <div class="controls">
+        <input id="numbers" type="text" placeholder="Enter numbers (max 15)">
 
-<div id="bars"></div>
+        <button class="secondary" onclick="generateRandom()">Auto Generate</button>
+
+        <select id="algorithm" onchange="updateInfo()">
+            <option value="bubble">Bubble Sort</option>
+            <option value="insertion">Insertion Sort</option>
+            <option value="selection">Selection Sort</option>
+        </select>
+
+        <select id="speed">
+            <option value="700">Slow</option>
+            <option value="350" selected>Medium</option>
+            <option value="120">Fast</option>
+        </select>
+
+        <button onclick="startSort()">Visualize</button>
+        <button class="danger" onclick="resetAll()">Reset</button>
+    </div>
+
+    <div class="info">
+        <p><b>Algorithm:</b> <span id="algoName">Bubble Sort</span></p>
+        <p><b>Time Complexity:</b> <span id="complexity">O(n²)</span></p>
+        <p><b>Type:</b> <span id="type">Stable, In-Place</span></p>
+    </div>
+
+    <div id="bars"></div>
+</div>
 
 <script src="script.js"></script>
 </body>

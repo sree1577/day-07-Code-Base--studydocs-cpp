@@ -1,30 +1,29 @@
-#include <iostream>
 #include <fstream>
 #include <vector>
 #include "algorithms.h"
 
 int main() {
-    std::vector<int> data = {50, 20, 40, 10, 30};
+    std::ifstream in("../input/input.txt");
+    if (!in) return 1;
 
-    bubbleSort(data);
+    int algo;
+    in >> algo;
 
-    std::ofstream outFile("../output/result.txt");
-    if (!outFile) {
-        std::cerr << "Error: output folder missing!" << std::endl;
-        return 1;
-    }
+    std::vector<int> data;
+    int x;
+    while (in >> x) data.push_back(x);
+    in.close();
 
-    for (size_t i = 0; i < data.size(); i++) {
-        outFile << data[i];
-        if (i != data.size() - 1)
-            outFile << " ";
-    }
-    outFile.close();
+    if (data.empty()) return 1;
 
-    // 👇 PRINT TO TERMINAL
-    std::cout << "Sorted Output: ";
-    for (int n : data) std::cout << n << " ";
-    std::cout << std::endl;
+    if (algo == 1) bubbleSort(data);
+    else if (algo == 2) insertionSort(data);
+    else if (algo == 3) selectionSort(data);
+    else return 1;
+
+    std::ofstream out("../output/result.txt");
+    for (int n : data) out << n << " ";
+    out.close();
 
     return 0;
 }
